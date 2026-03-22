@@ -1,0 +1,299 @@
+@charset "UTF-8";
+.sponly{
+    display: none;
+}
+body{
+    font-family: "Crimson Text", serif;
+    background-color: #1C1C1C;
+    color: #FFF;
+    font-size: 16px;
+    /* display: none; */
+}
+img{
+    max-width: 100%;
+}
+.wrapper{
+    max-width: 1050px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+.sectitlle{
+    display: inline-block;
+    font-size: 36px;
+    font-weight: bold;
+    /* margin-top: 130px; */
+    margin-bottom: 52px;
+    border-bottom: #4B2A2A solid 4px;
+}
+#concept,#menu,#access{
+    padding-top: 130px;
+}
+
+/* ヘッダー */
+#header{
+    background-image: url(../img/mainvis.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    height: 100vh;
+}
+.sitetitle{
+    display: block;
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 50px;
+}
+.sitetitle span{
+    text-shadow: 4px 4px 10px rgb(0, 0, 0, 40%);
+}
+.cafebar{
+    font-size: 40px;
+}
+.cocoro{
+    font-size: 90px;
+    font-weight: bold;
+}
+#mainnav{
+    background-color: rgb(0, 0, 0, 40%);
+    height: 60px;
+    display: flex;
+    align-items: center;
+}
+#mainnav ul{
+    display: flex;
+    justify-content: space-around;
+}
+#mainnav li{
+    font-size: 18px;
+    font-weight: bold;
+    position: relative;
+}
+#mainnav li::after{
+    position: absolute;
+    left: 0;
+    content: "";
+    width: 100%;
+    height: 2px;
+    background-color: #4B2A2A;
+    bottom: -1px;
+    transform: scale(0,1);
+    transform-origin: left top;
+    transition: 0.5s;
+}
+#mainnav li:hover::after{
+    transform: scale(1,1);
+}
+
+.m_fixed{
+	left: 0;
+	position: fixed;
+	top: 0;
+    z-index: 10;
+    width: 100%;
+}
+
+/* コンセプト */
+#concept h3{
+    font-size: 18px;
+}
+#concept p{
+    line-height: 1.56;
+    padding-top: 36px
+}
+
+/* メニュー */
+.menulist{
+    display: flex;
+    flex-wrap: wrap;
+}
+.menulist li{
+    font-size: 35px;
+    font-weight: bold;
+    text-shadow: 4px 4px 10px rgb(0, 0, 0, 40%);
+    filter: brightness(50%);
+    transition: 0.3s;
+}
+.menulist li:hover{
+    filter: brightness(100%);
+    transition: 0.3s;
+}
+.lunch,.dinner{
+    width: 50%;
+}
+.desert,.drink,.takeout{
+    width: 33.3%;
+}
+.lunch a,.dinner a,.desert a,.drink a,.takeout a{
+    padding-top: 160px;
+    display: block;
+    background-size: cover;
+    background-position: center;
+    height: 280px;
+}
+.lunch a{
+    background-image: url(../img/lunch.jpg);
+}
+.dinner a{
+    background-image: url(../img/dinner.jpg);
+}
+.desert a{
+    background-image: url(../img/desert.jpg);
+}
+.drink a{
+    background-image: url(../img/drink.jpg);
+}
+.takeout a{
+    background-image: url(../img/takeout.jpg);
+}
+
+/* アクセス */
+.accessinnner{
+    display: flex;
+}
+.accessinnner iframe{
+    width: 80%;
+    margin-right: 30px;
+}
+.accesstext{
+    display: flex;
+    flex-wrap: wrap;
+    text-align: left;
+    align-items: center;
+    padding: 60px 0;
+}
+.accesstext dt{
+    width: 20%;
+}
+.accesstext dd{
+    width: 80%;
+}
+/* フッター */
+#footer{
+    background-color: #3B1F1A;
+    margin-top: 170px;
+    padding: 37px;
+}
+.sns,.footerlogo{
+    display: flex;
+    justify-content: center;
+}
+.sns li{
+    padding: 0 50px;
+    padding-bottom: 55px;
+}
+.sns img{
+    width: 45px;
+}
+.footerlogo{
+    align-items: center;
+}
+.footercafe{
+    font-size: 25px;
+}
+.footercocoro{
+    padding-left: 15px;
+    font-size: 35px;
+    font-weight: bold;
+}
+.copy{
+    text-align: center;
+    padding-top: 70px;
+    font-size: 12px;
+}
+
+@media screen and (max-width:700px) {
+    .sponly{
+        display: inline-block;
+    }
+    #concept,#menu,#access{
+        padding-top: 80px;
+    }
+
+    /* ヘッダー */
+    #header{
+        height: 50vh;
+    }
+    .cafebar{
+        font-size: 16px;
+    }
+    .cocoro{
+        font-size: 32px;
+    }
+    .sitetitle{
+        padding-top: 25px;
+        padding-bottom: 20px;
+    }
+    #mainnav li{
+        font-size: 15px;
+    }
+    .mainnav{
+        height: 40px;
+    }
+    .mainnav ul{
+        padding-top: 10px;
+    }
+
+    .sectitlle{
+        font-size: 24px;
+    }
+
+    /* メニュー */
+    .menulist{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .lunch,.dinner,.desert,.drink,.takeout{
+        width: 100%;
+    }
+    .desert a{
+        background-image: url(../img/desert.jpg);
+    }
+    .drink a{
+        background-image: url(../img/drink.jpg);
+    }
+    .takeout a{
+        background-image: url(../img/takeout.jpg);
+    }
+    .menulist li{
+        font-size: 30px;
+        filter: none;
+    }
+
+    /* アクセス */
+    .accessinnner{
+        flex-direction: column;
+    }
+    .accessinnner iframe{
+        width: 100%;
+        margin-right: 0;
+    }
+    .accesstext{
+        font-size: 14px;
+        padding: 35px 0;
+    }
+    .accesstext dt,.accesstext dd{
+        margin-bottom: 50px;
+    }
+
+    /* フッター */
+    #footer{
+        padding: 20px;
+        margin-top: 0;
+    }
+    .sns li{
+        padding-bottom: 40px;
+    }
+    .copy{
+        padding-top: 35px;
+
+    }
+    .footercafe{
+    font-size: 16px;
+    }
+    .footercocoro{
+        font-size: 25px;
+    }
+}
